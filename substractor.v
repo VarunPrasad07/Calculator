@@ -1,6 +1,6 @@
 module substractor( input [3:0] a,b, output [4:0] diff);
 wire [3:0]b_not;
-wire [3:0]temp;
+wire [4:0]temp;  // temp[4] is the discarded carry of the 1s-complement add
 not (b_not[0],b[0]);
 not (b_not[1],b[1]);
 not (b_not[2],b[2]);
